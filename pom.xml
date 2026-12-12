@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.clrs</groupId>
+    <groupId>com.clrss</groupId>
     <artifactId>chat-monitor</artifactId>
     <version>1.0.0</version>
 
@@ -13,7 +13,7 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <grpc.version>1.68.1</grpc.version>
-        <protobuf.version>4.28.2</protobuf.version>
+        <protobuf.version>3.25.5</protobuf.version>
         <javafx.version>21.0.5</javafx.version>
     </properties>
 
