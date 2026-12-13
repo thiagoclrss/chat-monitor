@@ -1,10 +1,10 @@
-package br.com.clrss.grpc;
+package com.clrss.monitor.grpc;
 
 import com.clrss.monitor.grpc.proto.AlertResponse;
 import com.clrss.monitor.grpc.proto.MonitorServiceGrpc;
 import com.clrss.monitor.grpc.proto.SuspiciousAlertRequest;
-import br.com.clrss.mom.AlertPayload;
-import br.com.clrss.mom.MomPublisher;
+import com.clrss.monitor.mom.AlertPayload;
+import com.clrss.monitor.mom.MomPublisher;
 import io.grpc.Server;
 import io.grpc.ServerBuilder;
 import io.grpc.stub.StreamObserver;

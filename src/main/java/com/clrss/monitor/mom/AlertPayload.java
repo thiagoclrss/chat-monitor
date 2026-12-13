@@ -1,4 +1,4 @@
-package br.com.clrss.mom;
+package com.clrss.monitor.mom;
 
 import java.util.List;
 

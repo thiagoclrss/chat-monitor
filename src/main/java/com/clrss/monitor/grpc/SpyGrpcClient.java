@@ -1,4 +1,4 @@
-package br.com.clrss.grpc;
+package com.clrss.monitor.grpc;
 
 import com.clrss.monitor.grpc.proto.AlertResponse;
 import com.clrss.monitor.grpc.proto.MonitorServiceGrpc;

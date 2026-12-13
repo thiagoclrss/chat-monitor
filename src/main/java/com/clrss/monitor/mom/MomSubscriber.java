@@ -1,7 +1,5 @@
-package br.com.clrss.monitor;
+package com.clrss.monitor.mom;
 
-import br.com.clrss.mom.AlertPayload;
-import br.com.clrss.mom.MomPublisher;
 import com.google.gson.Gson;
 import com.rabbitmq.client.BuiltinExchangeType;
 import com.rabbitmq.client.Channel;
