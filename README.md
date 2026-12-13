@@ -46,8 +46,8 @@ chat-monitor/
 ├── pom.xml
 └── src/main/
     ├── proto/
-    │   └── monitor.proto         # Contrato gRPC (MonitorService)
-    └── java/com/clrs/monitor/
+    │   └── monitor.proto         # Contrato 
+    └── java/com/clrss/monitor/
         ├── AppLauncher.java      # Ponto de entrada do .jar executável
         ├── MainMenuApp.java      # Menu principal para abrir os módulos
         ├── grpc/                 # Servidor gRPC (Gateway) e Cliente gRPC (Espião)
